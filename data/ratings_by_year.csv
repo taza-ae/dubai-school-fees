@@ -1,0 +1,65 @@
+inspection_year,rating,schools,schools_rated,share_pct
+2008-09,Outstanding,4,94,4.3
+2008-09,Good,32,94,34.0
+2008-09,Acceptable,48,94,51.1
+2008-09,Unsatisfactory,10,94,10.6
+2009-10,Outstanding,2,113,1.8
+2009-10,Good,41,113,36.3
+2009-10,Acceptable,62,113,54.9
+2009-10,Unsatisfactory,8,113,7.1
+2010-11,Outstanding,6,116,5.2
+2010-11,Good,46,116,39.7
+2010-11,Acceptable,57,116,49.1
+2010-11,Unsatisfactory,7,116,6.0
+2011-12,Outstanding,10,124,8.1
+2011-12,Good,47,124,37.9
+2011-12,Acceptable,59,124,47.6
+2011-12,Unsatisfactory,8,124,6.5
+2012-13,Outstanding,11,129,8.5
+2012-13,Good,49,129,38.0
+2012-13,Acceptable,62,129,48.1
+2012-13,Unsatisfactory,7,129,5.4
+2013-14,Outstanding,11,130,8.5
+2013-14,Good,55,130,42.3
+2013-14,Acceptable,59,130,45.4
+2013-14,Unsatisfactory,5,130,3.8
+2014-15,Outstanding,13,132,9.8
+2014-15,Good,57,132,43.2
+2014-15,Acceptable,56,132,42.4
+2014-15,Unsatisfactory,6,132,4.5
+2015-16,Outstanding,15,139,10.8
+2015-16,Very good,11,139,7.9
+2015-16,Good,56,139,40.3
+2015-16,Acceptable,51,139,36.7
+2015-16,Weak,6,139,4.3
+2016-17,Outstanding,15,149,10.1
+2016-17,Very good,12,149,8.1
+2016-17,Good,67,149,45.0
+2016-17,Acceptable,47,149,31.5
+2016-17,Weak,8,149,5.4
+2017-18,Outstanding,14,155,9.0
+2017-18,Very good,23,155,14.8
+2017-18,Good,66,155,42.6
+2017-18,Acceptable,48,155,31.0
+2017-18,Weak,4,155,2.6
+2018-19,Outstanding,17,162,10.5
+2018-19,Very good,23,162,14.2
+2018-19,Good,69,162,42.6
+2018-19,Acceptable,49,162,30.2
+2018-19,Weak,4,162,2.5
+2019-20,Outstanding,1,110,0.9
+2019-20,Very good,13,110,11.8
+2019-20,Good,54,110,49.1
+2019-20,Acceptable,40,110,36.4
+2019-20,Weak,2,110,1.8
+2020-21,Good,17,30,56.7
+2020-21,Acceptable,13,30,43.3
+2022-23,Outstanding,20,198,10.1
+2022-23,Very good,39,198,19.7
+2022-23,Good,84,198,42.4
+2022-23,Acceptable,54,198,27.3
+2022-23,Weak,1,198,0.5
+latest,Outstanding,23,209,11.0
+latest,Very good,48,209,23.0
+latest,Good,87,209,41.6
+latest,Acceptable,51,209,24.4

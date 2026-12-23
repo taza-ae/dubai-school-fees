@@ -1,0 +1,114 @@
+school_year,curriculum,schools,students,share_of_students_pct
+2010-11,UK,40,46299,26.3
+2010-11,American,24,31738,18.1
+2010-11,Indian,18,48714,27.7
+2010-11,IB,8,6762,3.8
+2010-11,UAE Ministry of Education,10,12866,7.3
+2010-11,Two curricula,11,18583,10.6
+2010-11,Other national curricula,11,8227,4.7
+2011-12,UK,41,50161,26.3
+2011-12,American,24,34445,18.1
+2011-12,Indian,20,52171,27.4
+2011-12,IB,8,7987,4.2
+2011-12,UAE Ministry of Education,10,13285,7.0
+2011-12,Two curricula,13,20711,10.9
+2011-12,Other national curricula,11,9221,4.8
+2012-13,UK,41,54142,26.1
+2012-13,American,24,36421,17.6
+2012-13,Indian,21,57486,27.7
+2012-13,IB,8,9048,4.4
+2012-13,UAE Ministry of Education,10,13368,6.5
+2012-13,Two curricula,14,23489,11.3
+2012-13,Other national curricula,11,10278,5.0
+2013-14,UK,44,59706,26.4
+2013-14,American,24,38679,17.1
+2013-14,Indian,22,62929,27.8
+2013-14,IB,9,10596,4.7
+2013-14,UAE Ministry of Education,10,13310,5.9
+2013-14,Two curricula,16,27334,12.1
+2013-14,Other national curricula,11,10060,4.4
+2014-15,UK,50,64135,27.1
+2014-15,American,24,38802,16.4
+2014-15,Indian,24,65105,27.5
+2014-15,IB,9,11793,5.0
+2014-15,UAE Ministry of Education,10,12609,5.3
+2014-15,Two curricula,18,31092,13.1
+2014-15,Other national curricula,11,9376,4.0
+2015-16,UK,52,67975,27.6
+2015-16,American,24,40499,16.4
+2015-16,Indian,24,64418,26.1
+2015-16,IB,10,13270,5.4
+2015-16,UAE Ministry of Education,10,12509,5.1
+2015-16,Two curricula,19,33786,13.7
+2015-16,Other national curricula,11,9136,3.7
+2016-17,UK,60,75122,29.4
+2016-17,American,27,41061,16.1
+2016-17,Indian,24,64395,25.2
+2016-17,IB,10,13232,5.2
+2016-17,UAE Ministry of Education,10,12279,4.8
+2016-17,Two curricula,19,34963,13.7
+2016-17,Other national curricula,11,9522,3.7
+2017-18,UK,62,81348,30.9
+2017-18,American,27,41882,15.9
+2017-18,Indian,26,64150,24.4
+2017-18,IB,11,13794,5.2
+2017-18,UAE Ministry of Education,10,11874,4.5
+2017-18,French,5,4849,1.8
+2017-18,Two curricula,21,35403,13.4
+2017-18,Other national curricula,11,10008,3.8
+2018-19,UK,67,86359,31.8
+2018-19,American,31,43016,15.8
+2018-19,Indian,27,64276,23.6
+2018-19,IB,14,15165,5.6
+2018-19,UAE Ministry of Education,12,13032,4.8
+2018-19,French,5,5079,1.9
+2018-19,Two curricula,21,35387,13.0
+2018-19,Other national curricula,11,9661,3.6
+2019-20,UK,68,90074,31.6
+2019-20,American,31,44265,15.5
+2019-20,Indian,28,70282,24.7
+2019-20,IB,15,15961,5.6
+2019-20,UAE Ministry of Education,12,13336,4.7
+2019-20,French,5,5311,1.9
+2019-20,Two curricula,21,35861,12.6
+2019-20,Other national curricula,11,9702,3.4
+2020-21,UK,69,89022,32.7
+2020-21,American,34,41185,15.1
+2020-21,Indian,29,66714,24.5
+2020-21,IB,15,15967,5.9
+2020-21,UAE Ministry of Education,12,12511,4.6
+2020-21,French,5,5424,2.0
+2020-21,Two curricula,21,33251,12.2
+2020-21,Other national curricula,12,7956,2.9
+2021-22,UK,72,97138,33.8
+2021-22,American,36,41875,14.6
+2021-22,Indian,29,69491,24.2
+2021-22,IB,16,18439,6.4
+2021-22,UAE Ministry of Education,12,11603,4.0
+2021-22,French,6,6110,2.1
+2021-22,Two curricula,21,35065,12.2
+2021-22,Other national curricula,12,7420,2.6
+2022-23,UK,75,111653,34.3
+2022-23,American,37,46002,14.1
+2022-23,Indian,29,78497,24.1
+2022-23,IB,17,22004,6.8
+2022-23,UAE Ministry of Education,14,12141,3.7
+2022-23,French,6,7244,2.2
+2022-23,Two curricula,21,38716,11.9
+2022-23,Other national curricula,13,8920,2.7
+2023-24,UK,78,126310,34.6
+2023-24,American,37,50554,13.9
+2023-24,Indian,31,87594,24.0
+2023-24,IB,17,25992,7.1
+2023-24,UAE Ministry of Education,14,12912,3.5
+2023-24,French,6,8622,2.4
+2023-24,Two curricula,21,41868,11.5
+2023-24,Other national curricula,13,10942,3.0
+2024-25,UK,86,136870,35.3
+2024-25,American,37,53460,13.8
+2024-25,Indian,31,91481,23.6
+2024-25,IB,17,28049,7.2
+2024-25,UAE Ministry of Education,14,12935,3.3
+2024-25,French,7,9056,2.3
+2024-25,Two curricula,21,44158,11.4
+2024-25,Other national curricula,13,11372,2.9

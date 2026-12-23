@@ -1,0 +1,50 @@
+{
+ "publisher": "Knowledge and Human Development Authority (KHDA), Government of Dubai",
+ "title": "Dubai's Private Schools Open Data",
+ "page": "https://web.khda.gov.ae/en/Resources/KHDA-data-statistics",
+ "file": "https://web.khda.gov.ae/KHDA/media/KHDA/DubaiPrivateSchoolsOpenData.xlsx",
+ "sha256": "514b6afb0c625c8916dd5e401f51a07131356fcff8b8c087d2df602647106685",
+ "bytes": 1406538,
+ "register_sheet": "Main information 2024-2025",
+ "schools_in_register": 226,
+ "fee_years": [
+  "2011-12",
+  "2012-13",
+  "2013-14",
+  "2014-15",
+  "2015-16",
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25"
+ ],
+ "curriculum_years": [
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25"
+ ],
+ "fee_cells_left_out_as_errors": 10,
+ "min_schools_per_row": 5,
+ "rows": {
+  "fees_by_year.csv": 14,
+  "fees_by_grade.csv": 210,
+  "fees_by_curriculum.csv": 64,
+  "fees_by_rating.csv": 46,
+  "fees_by_curriculum_and_rating.csv": 16,
+  "fee_changes.csv": 13,
+  "school_path_cost.csv": 7,
+  "ratings_by_year.csv": 64,
+  "students_by_curriculum.csv": 113
+ },
+ "last_modified": "Wed, 12 Nov 2025 13:58:12 GMT"
+}
