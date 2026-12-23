@@ -1,0 +1,101 @@
+{
+  "name": "dubai-school-fees",
+  "github": "taza-ae/dubai-school-fees",
+  "doi": null,
+  "title": "Dubai School Fees by Curriculum and Rating",
+  "subtitle": "City-level tuition at Dubai private schools by year, curriculum, rating, grade",
+  "pretty_name": "Dubai school fees",
+  "licence": {
+    "hf": {
+      "license": "other",
+      "license_name": "cc-by-4.0-with-khda-open-data-conditions",
+      "license_link": "https://github.com/taza-ae/dubai-school-fees/blob/main/LICENSE.md"
+    },
+    "kaggle": "other",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "data/*.csv",
+    "data/source.json",
+    "LICENSE.md",
+    "METHOD.md",
+    "DATA-DICTIONARY.md",
+    "SOURCES.md",
+    "FACTS.md",
+    "CHANGELOG.md",
+    "CITATION.cff"
+  ],
+  "hf_images": [
+    "img/fees-light.svg",
+    "img/changes-light.svg"
+  ],
+  "cover": ".github/social-preview.jpg",
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "education",
+    "school-fees",
+    "private-schools",
+    "khda",
+    "cost-of-living",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {
+      "config_name": "fees_by_curriculum",
+      "data_files": "data/fees_by_curriculum.csv",
+      "default": true
+    },
+    {
+      "config_name": "fees_by_year",
+      "data_files": "data/fees_by_year.csv"
+    },
+    {
+      "config_name": "fees_by_rating",
+      "data_files": "data/fees_by_rating.csv"
+    },
+    {
+      "config_name": "fees_by_curriculum_and_rating",
+      "data_files": "data/fees_by_curriculum_and_rating.csv"
+    },
+    {
+      "config_name": "fees_by_grade",
+      "data_files": "data/fees_by_grade.csv"
+    },
+    {
+      "config_name": "fee_changes",
+      "data_files": "data/fee_changes.csv"
+    },
+    {
+      "config_name": "school_path_cost",
+      "data_files": "data/school_path_cost.csv"
+    },
+    {
+      "config_name": "ratings_by_year",
+      "data_files": "data/ratings_by_year.csv"
+    },
+    {
+      "config_name": "students_by_curriculum",
+      "data_files": "data/students_by_curriculum.csv"
+    }
+  ],
+  "kaggle_keywords": [
+    "education",
+    "primary and secondary schools",
+    "economics",
+    "asia"
+  ],
+  "notebook_title": "Dubai school fees: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-school-fees",
+  "notebook_tags": [
+    "education",
+    "economics",
+    "asia",
+    "beginner",
+    "pandas"
+  ],
+  "sources": "Knowledge and Human Development Authority (KHDA), Government of Dubai: Dubai's Private Schools Open Data, https://web.khda.gov.ae/en/Resources/KHDA-data-statistics. City-level statistics computed by Taza; the KHDA file is not included.",
+  "update_frequency": "annually"
+}

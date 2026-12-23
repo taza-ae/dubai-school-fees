@@ -1,0 +1,123 @@
+{
+ "fees_by_year.csv": {
+  "description": "Private schools in Dubai by school year: number of schools with published tuition and percentiles of the school's average yearly fee, with the fee of the school attended by the median pupil.",
+  "columns": {
+   "school_year": "School year, for example 2024-25",
+   "schools": "Schools with a fee between KG1/FS2 and Grade 12/Year 13",
+   "fee_p10": "10th percentile of the school's average yearly tuition, AED (ten or more schools)",
+   "fee_p25": "Lower quarter (25th percentile) of the school's average yearly tuition, AED",
+   "fee_median": "Median of the school's average yearly tuition, AED",
+   "fee_p75": "Upper quarter (75th percentile) of the school's average yearly tuition, AED",
+   "fee_p90": "90th percentile of the school's average yearly tuition, AED (ten or more schools)",
+   "schools_in_current_register": "Of those, schools found in KHDA's current list",
+   "schools_with_enrolment": "Of those, schools with an enrolment figure for the year",
+   "students_in_those_schools": "Pupils in those schools",
+   "fee_median_student": "Yearly fee of the school attended by the median pupil, AED"
+  }
+ },
+ "fees_by_curriculum.csv": {
+  "description": "Yearly tuition at Dubai private schools by school year and curriculum, from 2017/18. Groups of fewer than five schools are left out.",
+  "columns": {
+   "school_year": "School year",
+   "curriculum": "UK, American, Indian, IB, UAE Ministry of Education, French, Two curricula, Other national curricula",
+   "schools": "Schools in the group",
+   "fee_p10": "10th percentile of the school's average yearly tuition, AED (ten or more schools)",
+   "fee_p25": "Lower quarter (25th percentile) of the school's average yearly tuition, AED",
+   "fee_median": "Median of the school's average yearly tuition, AED",
+   "fee_p75": "Upper quarter (75th percentile) of the school's average yearly tuition, AED",
+   "fee_p90": "90th percentile of the school's average yearly tuition, AED (ten or more schools)",
+   "students": "Pupils in those schools, when known for all of them"
+  }
+ },
+ "fees_by_rating.csv": {
+  "description": "Yearly tuition at Dubai private schools by school year and KHDA inspection rating.",
+  "columns": {
+   "school_year": "School year",
+   "rating": "Inspection rating",
+   "rating_from": "Inspection year of the rating, or latest",
+   "schools": "Schools in the group",
+   "fee_p10": "10th percentile of the school's average yearly tuition, AED (ten or more schools)",
+   "fee_p25": "Lower quarter (25th percentile) of the school's average yearly tuition, AED",
+   "fee_median": "Median of the school's average yearly tuition, AED",
+   "fee_p75": "Upper quarter (75th percentile) of the school's average yearly tuition, AED",
+   "fee_p90": "90th percentile of the school's average yearly tuition, AED (ten or more schools)"
+  }
+ },
+ "fees_by_curriculum_and_rating.csv": {
+  "description": "Yearly tuition by curriculum and latest inspection rating, newest school year.",
+  "columns": {
+   "school_year": "School year",
+   "curriculum": "Curriculum group",
+   "rating": "Latest inspection rating",
+   "schools": "Schools in the group",
+   "fee_p25": "Lower quarter (25th percentile) of the school's average yearly tuition, AED",
+   "fee_median": "Median of the school's average yearly tuition, AED",
+   "fee_p75": "Upper quarter (75th percentile) of the school's average yearly tuition, AED"
+  }
+ },
+ "fees_by_grade.csv": {
+  "description": "Yearly tuition by school year and grade, pre-primary to Grade 13, on one scale for the grades and years systems.",
+  "columns": {
+   "school_year": "School year",
+   "level": "0 pre-primary/FS1, 1 KG1/FS2, 2 KG2/Year 1, 3 to 14 Grade 1/Year 2 to Grade 12/Year 13, 15 Grade 13",
+   "level_name": "The level in words",
+   "schools": "Schools with a fee at that level",
+   "fee_p10": "10th percentile of the fee at that level, AED",
+   "fee_p25": "Lower quarter of the fee at that level, AED",
+   "fee_median": "Median fee at that level, AED",
+   "fee_p75": "Upper quarter of the fee at that level, AED",
+   "fee_p90": "90th percentile of the fee at that level, AED"
+  }
+ },
+ "fee_changes.csv": {
+  "description": "How tuition changed at the same schools from one school year to the next.",
+  "columns": {
+   "from_year": "Earlier school year",
+   "to_year": "Later school year",
+   "schools_compared": "Schools linked in both years",
+   "change_p25_pct": "Lower quarter of the change, %",
+   "change_median_pct": "Median change, %",
+   "change_p75_pct": "Upper quarter of the change, %",
+   "change_mean_pct": "Mean change, %",
+   "share_unchanged_pct": "Share of schools with a change under 0.05%",
+   "share_raised_pct": "Share of schools that raised fees, %",
+   "share_lowered_pct": "Share of schools that lowered fees, %"
+  }
+ },
+ "school_path_cost.csv": {
+  "description": "Fourteen years of school, KG1/FS2 to Grade 12/Year 13, at the newest year's fees, by curriculum.",
+  "columns": {
+   "school_year": "School year of the fees",
+   "curriculum": "Curriculum group, or All curricula",
+   "schools": "Schools with a fee at each of the fourteen levels",
+   "years_of_school": "Levels summed (14)",
+   "total_p25": "Lower quarter of the fourteen-year total, AED",
+   "total_median": "Median fourteen-year total, AED",
+   "total_p75": "Upper quarter of the fourteen-year total, AED"
+  }
+ },
+ "ratings_by_year.csv": {
+  "description": "KHDA inspection ratings by inspection year, for schools open today.",
+  "columns": {
+   "inspection_year": "Inspection year, or latest",
+   "rating": "Inspection rating",
+   "schools": "Schools with that rating",
+   "schools_rated": "Schools of the current list rated that year",
+   "share_pct": "Share of rated schools, %"
+  }
+ },
+ "students_by_curriculum.csv": {
+  "description": "Schools and pupils by curriculum and school year, for schools open today.",
+  "columns": {
+   "school_year": "School year",
+   "curriculum": "Curriculum group",
+   "schools": "Schools with pupils that year",
+   "students": "Pupils",
+   "share_of_students_pct": "Share of all pupils in the current list, %"
+  }
+ },
+ "source.json": {
+  "description": "The KHDA workbook the tables were built from: address, server date, size, SHA-256, fee years and row counts.",
+  "columns": {}
+ }
+}
