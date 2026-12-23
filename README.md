@@ -97,13 +97,13 @@ rated Outstanding or Very good; there are also schools rated Good at a fraction 
 
 ## How fees are allowed to move
 
-Schools in Dubai cannot set tuition freely. Each year KHDA announces an Education Cost Index, and a school may raise
-its fees by that index, by a multiple of it if its inspection rating improved, or not at all if its rating fell
-([KHDA, 2 April 2024](https://web.khda.gov.ae/en/About-Us/News/2024/Education-Cost-Index-set-at-2-6-per-cent-for-2024)).
+Schools in Dubai cannot set tuition freely. KHDA announces an Education Cost Index, and a school may apply to raise
+its fees within it. For 2024/25 a school that kept its inspection rating could go up to the index, one that improved
+up to 1.5 to 2 times the index, and one whose rating fell could not raise fees ([KHDA, 2 April 2024](https://web.khda.gov.ae/en/About-Us/News/2024/Education-Cost-Index-set-at-2-6-per-cent-for-2024)).
 The file shows the rule at work: for 2024/25 the index was 2.6%, and the median change at the same schools is
 exactly 2.6%; in the years of a fee freeze nearly every school charged the same as the year before
-([`fee_changes.csv`](data/fee_changes.csv)). For 2025/26 the index is 2.35%
-([KHDA](https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index)); KHDA's file does not hold that year's
+([`fee_changes.csv`](data/fee_changes.csv)). For 2025/26 the index is 2.35%, for
+for-profit schools, and is the ceiling for any increase ([KHDA](https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index)); KHDA's file does not hold that year's
 fees yet, and a scheduled job here picks the new file up when KHDA publishes it.
 
 ## What is in it
@@ -175,8 +175,9 @@ Education and Indian curricula at the low end, International Baccalaureate at th
 **Do better-rated schools cost more?** On the whole yes, and the gap is large between Good and Very good. See
 [`fees_by_rating.csv`](data/fees_by_rating.csv).
 
-**By how much can a school raise its fees?** By the Education Cost Index KHDA sets for the year, more if its
-inspection rating improved, not at all if it fell. KHDA must approve every change.
+**By how much can a school raise its fees?** By no more than KHDA allows for the year: up to 2.35% for
+2025/26. For 2024/25 it was up to 2.6%, more if the inspection rating had improved and nothing if it had fallen.
+KHDA must approve every change.
 
 **Is this an official KHDA publication?** No. The figures are computed by Taza from KHDA's open data. KHDA has not
 reviewed or endorsed them.
