@@ -150,7 +150,7 @@ def read_register(rows):
 
 def read_fees(rows):
     """Fee rows of one sheet: [{"key", "levels": {level: AED}, "mean", "scales"}]."""
-    hi = next(i for i, r in enumerate(rows[:8]) if sum(1 for x in r if khda.fee_level(x) is not None) >= 8)
+    hi = next(i for i, r in enumerate(rows[:8]) if sum(1 for x in r if khda.fee_level(x) is not None) >= 3)
     level_cols = [(i, khda.fee_level(h)) for i, h in enumerate(rows[hi]) if khda.fee_level(h) is not None]
     if any(lv < 0 for _, lv in level_cols):
         raise ValueError("a fee header maps to two levels: %r" % rows[hi])
@@ -242,9 +242,10 @@ def link(rows, targets):
 
 # ---------------------------------------------------------------- tables
 
-def write(name, fields, rows):
-    path = os.path.join(DATA, name)
-    os.makedirs(DATA, exist_ok=True)
+def write(name, fields, rows, out_dir=None):
+    out_dir = out_dir or DATA
+    path = os.path.join(out_dir, name)
+    os.makedirs(out_dir, exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         w.writeheader()
@@ -253,7 +254,8 @@ def write(name, fields, rows):
     return len(rows)
 
 
-def build(source=SOURCE, verbose=True):
+def build(source=SOURCE, verbose=True, out_dir=None):
+    out_dir = out_dir or DATA
     book = khda.read_workbook(source)
     main_name = next(n for n in book if n.lower().startswith("main information"))
     register = read_register(book[main_name])
@@ -456,19 +458,19 @@ def build(source=SOURCE, verbose=True):
     f9 = ["school_year", "curriculum", "schools", "students", "share_of_students_pct"]
 
     counts = {
-        "fees_by_year.csv": write("fees_by_year.csv", f1, t1),
-        "fees_by_grade.csv": write("fees_by_grade.csv", f2, t2),
-        "fees_by_curriculum.csv": write("fees_by_curriculum.csv", f3, t3),
-        "fees_by_rating.csv": write("fees_by_rating.csv", f4, t4),
-        "fees_by_curriculum_and_rating.csv": write("fees_by_curriculum_and_rating.csv", f5, t5),
-        "fee_changes.csv": write("fee_changes.csv", f6, t6),
-        "school_path_cost.csv": write("school_path_cost.csv", f7, t7),
-        "ratings_by_year.csv": write("ratings_by_year.csv", f8, t8),
-        "students_by_curriculum.csv": write("students_by_curriculum.csv", f9, t9),
+        "fees_by_year.csv": write("fees_by_year.csv", f1, t1, out_dir),
+        "fees_by_grade.csv": write("fees_by_grade.csv", f2, t2, out_dir),
+        "fees_by_curriculum.csv": write("fees_by_curriculum.csv", f3, t3, out_dir),
+        "fees_by_rating.csv": write("fees_by_rating.csv", f4, t4, out_dir),
+        "fees_by_curriculum_and_rating.csv": write("fees_by_curriculum_and_rating.csv", f5, t5, out_dir),
+        "fee_changes.csv": write("fee_changes.csv", f6, t6, out_dir),
+        "school_path_cost.csv": write("school_path_cost.csv", f7, t7, out_dir),
+        "ratings_by_year.csv": write("ratings_by_year.csv", f8, t8, out_dir),
+        "students_by_curriculum.csv": write("students_by_curriculum.csv", f9, t9, out_dir),
     }
     with open(source, "rb") as f:
         digest = hashlib.sha256(f.read()).hexdigest()
-    meta_path = os.path.join(DATA, "source.json")
+    meta_path = os.path.join(out_dir, "source.json")
     meta = {}
     if os.path.exists(meta_path):
         with open(meta_path, encoding="utf-8") as f:

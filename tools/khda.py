@@ -100,7 +100,7 @@ def school_year(sheet_name):
     return "%s-%s" % (m.group(1), m.group(2)[2:]) if m else None
 
 
-_DROP = {"private", "pvt", "school", "schools", "the", "llc", "l", "c", "fz", "fze", "co", "of", "for", "and",
+_DROP = {"private", "pvt", "school", "schools", "the", "co", "of", "for", "and",
          "sole", "proprietorship", "owned", "by", "one", "person", "company", "est"}
 
 
@@ -109,6 +109,7 @@ def key(name):
     s = re.sub(r"[^a-z0-9]+", " ", str(name or "").lower())
     s = re.sub(r"\b(a )?br(anch)?\.? of [a-z ]*$", " ", s)          # "(A Branch of <owner> LLC)"
     s = re.sub(r"\bdubai br(anch)?\b", " ", s)
+    s = re.sub(r"\b(l ?l ?c|fz ?llc|fz ?co|fze?)\b", " ", s)
     s = re.sub(r"\bbr\b", "branch", s)
     s = re.sub(r"\bal\b", " ", s)
     s = re.sub(r"\bjumeirah\b", "jumeira", s)
