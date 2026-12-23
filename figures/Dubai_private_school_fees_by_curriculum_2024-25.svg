@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 708" width="1200" height="708" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, sans-serif">
+<rect width="1200" height="708" fill="#ffffff"/>
+<line x1="300.0" x2="300.0" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="300.0" y="624" font-size="16" text-anchor="middle" fill="#54595d">0k</text>
+<line x1="375.5" x2="375.5" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<line x1="450.9" x2="450.9" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="450.9" y="624" font-size="16" text-anchor="middle" fill="#54595d">20k</text>
+<line x1="526.4" x2="526.4" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<line x1="601.8" x2="601.8" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="601.8" y="624" font-size="16" text-anchor="middle" fill="#54595d">40k</text>
+<line x1="677.3" x2="677.3" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<line x1="752.7" x2="752.7" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="752.7" y="624" font-size="16" text-anchor="middle" fill="#54595d">60k</text>
+<line x1="828.2" x2="828.2" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<line x1="903.6" x2="903.6" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="903.6" y="624" font-size="16" text-anchor="middle" fill="#54595d">80k</text>
+<line x1="979.1" x2="979.1" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<line x1="1054.5" x2="1054.5" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="1054.5" y="624" font-size="16" text-anchor="middle" fill="#54595d">100k</text>
+<line x1="1130.0" x2="1130.0" y1="32" y2="598" stroke="#dcdcdc" stroke-width="1"/>
+<text x="282" y="69.0" font-size="19" font-weight="700" text-anchor="end" fill="#202122">All schools</text>
+<text x="282" y="90.0" font-size="14" text-anchor="end" fill="#54595d">218 schools</text>
+<rect x="359.6" y="66.0" width="539.5" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="430.3" y="57.0" width="321.0" height="28" rx="6" fill="#f47230" opacity="0.55"/>
+<rect x="542.6" y="51.0" width="6" height="40" rx="3" fill="#f47230"/>
+<text x="911.1" y="77.0" font-size="18" font-weight="700" fill="#202122">32,545</text>
+<text x="282" y="131.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">IB</text>
+<text x="282" y="152.0" font-size="14" text-anchor="end" fill="#54595d">16 schools</text>
+<rect x="762.0" y="128.0" width="293.3" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="793.9" y="119.0" width="135.0" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="875.0" y="113.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="1067.3" y="139.0" font-size="18" font-weight="700" fill="#202122">76,596</text>
+<text x="282" y="193.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">Two curricula</text>
+<text x="282" y="214.0" font-size="14" text-anchor="end" fill="#54595d">20 schools</text>
+<rect x="407.5" y="190.0" width="453.8" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="521.6" y="181.0" width="289.7" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="755.0" y="175.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="873.3" y="201.0" font-size="18" font-weight="700" fill="#202122">60,693</text>
+<text x="282" y="255.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">French</text>
+<text x="282" y="276.0" font-size="14" text-anchor="end" fill="#54595d">7 schools</text>
+<rect x="616.9" y="243.0" width="105.3" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="673.0" y="237.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="734.2" y="263.0" font-size="18" font-weight="700" fill="#202122">49,834</text>
+<text x="282" y="317.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">UK</text>
+<text x="282" y="338.0" font-size="14" text-anchor="end" fill="#54595d">83 schools</text>
+<rect x="399.3" y="314.0" width="524.3" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="466.3" y="305.0" width="290.8" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="663.8" y="299.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="935.7" y="325.0" font-size="18" font-weight="700" fill="#202122">48,607</text>
+<text x="282" y="379.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">American</text>
+<text x="282" y="400.0" font-size="14" text-anchor="end" fill="#54595d">36 schools</text>
+<rect x="437.3" y="376.0" width="391.4" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="466.5" y="367.0" width="166.9" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="556.1" y="361.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="840.7" y="387.0" font-size="18" font-weight="700" fill="#202122">34,339</text>
+<text x="282" y="441.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">Indian</text>
+<text x="282" y="462.0" font-size="14" text-anchor="end" fill="#54595d">31 schools</text>
+<rect x="339.5" y="438.0" width="160.4" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="353.5" y="429.0" width="94.5" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="394.2" y="423.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="511.9" y="449.0" font-size="18" font-weight="700" fill="#202122">12,888</text>
+<text x="282" y="503.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">Other national curricula</text>
+<text x="282" y="524.0" font-size="14" text-anchor="end" fill="#54595d">13 schools</text>
+<rect x="335.6" y="500.0" width="352.9" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="352.5" y="491.0" width="173.2" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="372.8" y="485.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="700.5" y="511.0" font-size="18" font-weight="700" fill="#202122">10,041</text>
+<text x="282" y="565.0" font-size="19" font-weight="400" text-anchor="end" fill="#202122">UAE Ministry of Education</text>
+<text x="282" y="586.0" font-size="14" text-anchor="end" fill="#54595d">10 schools</text>
+<rect x="341.2" y="562.0" width="53.2" height="10" rx="5" fill="#d6e6fa"/>
+<rect x="346.9" y="553.0" width="38.9" height="28" rx="6" fill="#84b9f3" opacity="1"/>
+<rect x="355.1" y="547.0" width="6" height="40" rx="3" fill="#1757ac"/>
+<text x="406.5" y="573.0" font-size="18" font-weight="700" fill="#202122">7,697</text>
+<rect x="40" y="647" width="6" height="26" rx="3" fill="#1757ac"/>
+<text x="56" y="666" font-size="16" fill="#54595d">middle school (median)</text>
+<rect x="270" y="650" width="46" height="20" rx="5" fill="#84b9f3"/>
+<text x="326" y="666" font-size="16" fill="#54595d">middle half of schools</text>
+<rect x="530" y="655" width="46" height="10" rx="5" fill="#d6e6fa"/>
+<text x="586" y="666" font-size="16" fill="#54595d">middle 80%</text>
+<text x="1160" y="666" font-size="15" text-anchor="end" fill="#54595d">Data: Taza (taza.ae) from KHDA open data on Dubai private schools</text>
+</svg>
