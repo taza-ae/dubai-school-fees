@@ -1,0 +1,45 @@
+# KHDA replaces its workbook about once a year, when a school year's fees are final.
+# This job looks at the file twice a month and rebuilds the tables only when its content has changed.
+name: Look for a new KHDA file
+
+on:
+  schedule:
+    - cron: "23 5 3,17 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download the workbook and compare its checksum
+        id: fetch
+        run: echo "state=$(python3 tools/fetch.py --check | tail -n 1)" >> "$GITHUB_OUTPUT"
+      - name: Rebuild tables, charts and facts
+        if: steps.fetch.outputs.state == 'changed'
+        run: |
+          python3 tools/build.py
+          python3 tools/charts.py
+          python3 tools/facts.py
+          python3 -m unittest discover -s tests
+      - name: Commit
+        if: steps.fetch.outputs.state == 'changed'
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "Taza"
+            git config user.email "info@taza.ae"
+            git add -A
+            git commit -m "Rebuild from the KHDA file of $(python3 -c "import json;print(json.load(open('data/source.json')).get('last_modified','a new date'))")"
+            git push
+          else
+            echo "The file changed but the tables did not."
+          fi
+      - name: Nothing new
+        if: steps.fetch.outputs.state != 'changed'
+        run: echo "KHDA file ${{ steps.fetch.outputs.state }}."

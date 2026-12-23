@@ -72,7 +72,7 @@
 <rect x="355.1" y="547.0" width="6" height="40" rx="3" fill="#1757ac"/>
 <text x="406.5" y="573.0" font-size="18" font-weight="700" fill="#202122">7,697</text>
 <rect x="40" y="647" width="6" height="26" rx="3" fill="#1757ac"/>
-<text x="56" y="666" font-size="16" fill="#54595d">middle school (median)</text>
+<text x="56" y="666" font-size="16" fill="#54595d">median school</text>
 <rect x="270" y="650" width="46" height="20" rx="5" fill="#84b9f3"/>
 <text x="326" y="666" font-size="16" fill="#54595d">middle half of schools</text>
 <rect x="530" y="655" width="46" height="10" rx="5" fill="#d6e6fa"/>

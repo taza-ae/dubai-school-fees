@@ -1,0 +1,22 @@
+name: A figure looks wrong or a question about the data
+description: A figure you cannot reproduce, a grade or curriculum you think is grouped wrongly, or a question about the method.
+title: "[data] "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. This repository holds city figures only. Please do not post complaints about a school or details of a child here; issues are public. Questions about one school go to KHDA.
+  - type: input
+    id: file
+    attributes:
+      label: File and row
+      description: For example data/fees_by_curriculum.csv, 2024-25, Indian.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you expected and what you found
+    validations:
+      required: true

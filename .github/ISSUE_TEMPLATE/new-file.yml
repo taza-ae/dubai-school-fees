@@ -1,0 +1,16 @@
+name: KHDA has published a new file
+description: The tables here are behind KHDA's open data page.
+title: "[update] "
+labels: ["update"]
+body:
+  - type: input
+    id: seen
+    attributes:
+      label: What the KHDA page says
+      description: The "Last update" line next to "Dubai's Private Schools Open Data".
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else

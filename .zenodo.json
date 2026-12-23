@@ -1,0 +1,14 @@
+{
+  "title": "Dubai school fees: tuition at Dubai private schools by curriculum, inspection rating and grade",
+  "upload_type": "dataset",
+  "description": "<p>City-level figures for tuition at private schools in Dubai, computed from the open data of the Knowledge and Human Development Authority (KHDA): percentiles of the yearly fee by school year, curriculum, inspection rating and grade; the change at the same schools from each year to the next; the cost of fourteen years of school at one year's fees; inspection ratings by year; schools and pupils by curriculum. No school is named. Includes the script that rebuilds every table from KHDA's file.</p><p>Credit: Source: Taza (https://taza.ae), dubai-school-fees. Data: KHDA open data, which KHDA asks to be credited, not altered and not used for profit. Text and charts CC BY 4.0; code MIT. KHDA has not reviewed or endorsed this work.</p>",
+  "creators": [{"name": "Taza"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["Dubai", "UAE", "school fees", "private schools", "education", "KHDA", "tuition", "cost of living", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://taza.ae/", "relation": "isSupplementTo", "resource_type": "other"},
+    {"identifier": "https://web.khda.gov.ae/en/Resources/KHDA-data-statistics", "relation": "isDerivedFrom", "resource_type": "dataset"}
+  ]
+}

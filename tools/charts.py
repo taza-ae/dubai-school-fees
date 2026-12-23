@@ -86,7 +86,7 @@ def by_curriculum(theme, title=True):
         o.append(f'<text x="{end + 12:.1f}" y="{cy + 6:.1f}" font-size="18" font-weight="700" fill="{c["ink"]}">{money(r["fee_median"])}</text>')
     ly = top + band * len(items) + 62
     o.append(f'<rect x="40" y="{ly - 13}" width="6" height="26" rx="3" fill="{c["main"]}"/>')
-    o.append(f'<text x="56" y="{ly + 6}" font-size="16" fill="{c["ink2"]}">middle school (median)</text>')
+    o.append(f'<text x="56" y="{ly + 6}" font-size="16" fill="{c["ink2"]}">median school</text>')
     o.append(f'<rect x="270" y="{ly - 10}" width="46" height="20" rx="5" fill="{c["mid"]}"/>')
     o.append(f'<text x="326" y="{ly + 6}" font-size="16" fill="{c["ink2"]}">middle half of schools</text>')
     o.append(f'<rect x="530" y="{ly - 5}" width="46" height="10" rx="5" fill="{c["soft"]}"/>')
