@@ -31,6 +31,16 @@ def pct(v):
     return ("%.1f" % float(v)).rstrip("0").rstrip(".") + "%"
 
 
+def day(iso):
+    y, m, d = iso.split("-")
+    months = "January February March April May June July August September October November December".split()
+    return "%d %s %s" % (int(d), months[int(m) - 1], y)
+
+
+def pct2(v):
+    return ("%.2f" % float(v)).rstrip("0").rstrip(".") + "%"
+
+
 def load():
     with open(os.path.join(ROOT, "data", "source.json"), encoding="utf-8") as f:
         meta = json.load(f)
@@ -45,7 +55,7 @@ def load():
     grade = {int(r["level"]): r for r in rows("fees_by_grade.csv") if r["school_year"] == y}
     ratings = rows("ratings_by_year.csv")
     students = [r for r in rows("students_by_curriculum.csv") if r["school_year"] == y]
-    return dict(meta=meta, year=year, last=last, first=first, y=y, cur=cur, path=path, rating=rating,
+    return dict(meta=meta, rule=rows("fee_rule_by_year.csv"), year=year, last=last, first=first, y=y, cur=cur, path=path, rating=rating,
                 changes=changes, grade=grade, ratings=ratings, students=students)
 
 
@@ -60,6 +70,10 @@ def readme_block(d):
              "at the median school that teaches all of them."
              % (long_year(y), n(last["fee_median"]), last["schools"], n(last["fee_p25"]), n(last["fee_p75"]),
                 n(last["fee_median_student"]), n(allp["total_median"])))
+    now = d["rule"][-1]
+    if float(now["same_rating_max_pct"]) == 0:
+        o += ["", "**For %s Dubai froze private school fees: no school may charge more than the year before** ([KHDA, %s](%s))."
+              % (long_year(now["school_year"]), day(now["announced"]), now["source"])]
     o += ["", "### By curriculum, %s" % long_year(y), "",
           "AED a year. Each school counts once, with the average of its fees from KG1/FS2 to Grade 12/Year 13.", "",
           "| Curriculum | Schools | Pupils | Lower quarter | **Median** | Upper quarter | KG1 to Grade 12, median |",
@@ -87,6 +101,12 @@ def readme_block(d):
         o.append("| %s | %s | %s | %s | %s | %s |" % (
             long_year(r["to_year"]), r["schools_compared"], pct(r["change_median_pct"]),
             pct(r["share_unchanged_pct"]), pct(r["share_raised_pct"]), pct(r["share_lowered_pct"])))
+    done = {r["to_year"]: pct(r["change_median_pct"]) for r in d["changes"]}
+    o += ["", "### What KHDA allowed", "",
+          "| School year | The most a school could add | Announced | Median change at the same schools |", "|---|---|---|---:|"]
+    for r in reversed(d["rule"]):
+        o.append("| %s | %s | [%s](%s) | %s |" % (long_year(r["school_year"]), r["rule"], day(r["announced"]), r["source"],
+                                                 done.get(r["school_year"], "not published yet")))
     o += ["", END]
     return "\n".join(o)
 
@@ -158,6 +178,12 @@ def facts(d):
         "schools %s. `students_by_curriculum.csv`"
         % (pct(st["UK"]["share_of_students_pct"]), L(y), pct(st["Indian"]["share_of_students_pct"]),
            pct(st["American"]["share_of_students_pct"])),
+        "What KHDA allowed: %s. `fee_rule_by_year.csv`" % "; ".join(
+            "%s for %s%s" % ("no increase" if float(r["same_rating_max_pct"]) == 0
+                             else "up to %s" % pct2(r["same_rating_max_pct"]), L(r["school_year"]),
+                             " at a school that kept its inspection rating, more for a better one"
+                             if float(r["improved_rating_max_pct"]) > float(r["same_rating_max_pct"]) else "")
+            for r in d["rule"]),
     ]
     for i, s in enumerate(items, 1):
         out.append("%d. %s" % (i, s))

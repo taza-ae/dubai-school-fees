@@ -8,7 +8,8 @@
 - File: https://web.khda.gov.ae/KHDA/media/KHDA/DubaiPrivateSchoolsOpenData.xlsx
 - The page gives "Last update: November 2025"; the file read here carries the server date and checksum recorded in
   `data/source.json`.
-- No sign-in. The page is behind a bot filter that some scripts do not pass; the file itself downloads directly.
+- No sign-in. The site has a filter that refuses scripts which say who they are; `tools/fetch.py` does not work around
+  it. Save the file from the page in a browser.
 
 ### KHDA's terms, as written on that page (read 23 December 2026)
 
@@ -27,9 +28,9 @@ the Dubai Data Law.
 
 ### What we did with those terms
 
-- The workbook is **not copied** into this repository. `tools/fetch.py` takes it from KHDA each time.
+- The workbook is **not copied** into this repository. Everyone who needs it takes it from KHDA.
 - **No school-level rows** are published: no names, addresses, contacts, positions, or one school's fees or rating.
-  The tables are statistics over groups of at least five schools.
+  The fee tables are statistics over groups of at least five schools; the table of ratings is a count.
 - KHDA is named as the source wherever the figures appear.
 - This repository is free and carries no advertising. If you plan a commercial use of figures derived from KHDA's
   open data, read KHDA's page and ask KHDA.
@@ -41,17 +42,27 @@ the Dubai Open Data Licence. That licence allows commercial and non-commercial u
 "Private Entity Data": data that identifies a private body such as a school. Downloads there need a sign-in, and
 the tables hold the current year only, so this repository builds from the workbook on KHDA's own site.
 
+## What KHDA allowed, year by year
+
+`data/fee_rule_by_year.csv` is written by hand from KHDA's own announcements:
+
+- 2026/27, no increase, 22 May 2026: https://web.khda.gov.ae/en/About-Us/News/2026/Under-Hamdan-bin-Mohammed%E2%80%99s-directives,-Dubai-free
+  (the state news agency WAM carries it too: https://www.wam.ae/en/article/c0ca92k-khda-confirms-fee-increase-for-dubai%E2%80%99s-private)
+- 2025/26, 2.35%, 2 May 2025: https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index
+- 2024/25, 2.6%, 2 April 2024: https://web.khda.gov.ae/en/About-Us/News/2024/Education-Cost-Index-set-at-2-6-per-cent-for-2024
+- 2023/24, 3%, 10 March 2023: https://web.khda.gov.ae/en/About-Us/News/2023/3-per-cent-fee-increase-for-new-academic-year-appr
+- The multiples for a better rating (2, 1.75 and 1.5 times the index): KHDA, School Fees Framework,
+  https://web.khda.gov.ae/getattachment/Resources/Forms/FeeFramework-English.pdf.aspx?lang=en-GB
+
+Read 24 December 2026. The table starts with the oldest year whose announcement is on KHDA's site. For the years before
+it, `fee_changes.csv` shows what schools did.
+
 ## Used as checks, not as data
 
-- KHDA news, 2 April 2024, "Education Cost Index set at 2.6 per cent for 2024-25 academic year":
-  https://web.khda.gov.ae/en/About-Us/News/2024/Education-Cost-Index-set-at-2-6-per-cent-for-2024
-  The rule for fee changes and the 2.6% figure quoted in the README.
-- KHDA news, 2025, "Education Cost Index set at 2.35% for Dubai's for-profit private schools":
-  https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index
 - KHDA, "Dubai private school landscape 2024-25" (linked from the data page): total pupils and schools, compared
   with the workbook's enrolment columns in METHOD.md.
 - KHDA school directory: https://web.khda.gov.ae/en/Education-Directory/schools
 
 ## Not used
 
-School websites, comparison sites and press articles. Nothing here is collected from them.
+School websites, comparison sites and press articles. No figure here comes from them.

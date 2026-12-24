@@ -4,14 +4,16 @@
 
 # Dubai school fees
 
-What a year of private school costs in Dubai, by curriculum, by inspection rating and by grade, for fourteen
-school years, and how fees moved from each year to the next. City figures computed from the open data of Dubai's
+Dubai school fees as open data (CSV): what a year of private school costs, by curriculum, by inspection rating and by
+grade, for fourteen school years, how fees moved from each year to the next, and what the regulator allows. City figures computed from the open data of Dubai's
 education regulator, the Knowledge and Human Development Authority (KHDA), with the script that rebuilds them from
 KHDA's own file.
 
 <!-- figures:start -->
 
 **In the 2024/25 school year the median private school in Dubai charged AED 32,545 a year, taking each school's average across its grades; half of the 218 schools with published fees charged between AED 17,265 and AED 59,811.** Counted by pupils instead of by schools, the median pupil was in a school that charged AED 29,495. Fourteen years from KG1 or FS2 to Grade 12 or Year 13 at that year's fees add up to AED 417,910 at the median school that teaches all of them.
+
+**For 2026/27 Dubai froze private school fees: no school may charge more than the year before** ([KHDA, 22 May 2026](https://web.khda.gov.ae/en/About-Us/News/2026/Under-Hamdan-bin-Mohammed%E2%80%99s-directives,-Dubai-free)).
 
 ### By curriculum, 2024/25
 
@@ -60,9 +62,18 @@ The same schools compared from one school year to the next.
 | 2023/24 | 207 | 3% | 15% | 84.1% | 1% |
 | 2024/25 | 209 | 2.6% | 13.9% | 82.8% | 3.3% |
 
+### What KHDA allowed
+
+| School year | The most a school could add | Announced | Median change at the same schools |
+|---|---|---|---:|
+| 2026/27 | No increase at any private school | [22 May 2026](https://web.khda.gov.ae/en/About-Us/News/2026/Under-Hamdan-bin-Mohammed%E2%80%99s-directives,-Dubai-free) | not published yet |
+| 2025/26 | Up to 2.35% for eligible for-profit schools, as the ceiling for any increase; schools open for less than three years may not apply | [2 May 2025](https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index) | not published yet |
+| 2024/25 | Up to 2.6% for a school that kept its inspection rating; 1.5, 1.75 or 2 times that for a better rating; nothing for a lower rating | [2 April 2024](https://web.khda.gov.ae/en/About-Us/News/2024/Education-Cost-Index-set-at-2-6-per-cent-for-2024) | 2.6% |
+| 2023/24 | Up to 3% for a school that kept its inspection rating; for a better rating the multiples of the School Fees Framework (1.5 to 2 times); nothing for a lower rating | [10 March 2023](https://web.khda.gov.ae/en/About-Us/News/2023/3-per-cent-fee-increase-for-new-academic-year-appr) | 3% |
+
 <!-- figures:end -->
 
-**[fees_by_curriculum.csv](data/fees_by_curriculum.csv)** · [fee_changes.csv](data/fee_changes.csv) · [Facts](FACTS.md) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Sources and terms](SOURCES.md) · [How to cite](#how-to-cite) · **[Homes in Dubai on the map](https://taza.ae/)**
+**[Choose a curriculum on the page](https://taza-ae.github.io/dubai-school-fees/)** · [fees_by_curriculum.csv](data/fees_by_curriculum.csv) · [fee_changes.csv](data/fee_changes.csv) · [Facts](FACTS.md) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Sources and terms](SOURCES.md) · [How to cite](#how-to-cite) · [Homes in Dubai on the map](https://taza.ae/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/fees-dark.svg">
@@ -83,10 +94,9 @@ exam fees and registration deposits are not in them, and neither are discounts o
 Emirati children in Dubai study. Government schools are not in the file.
 
 **No school is named here.** KHDA publishes its file for free use but says it is not meant for profit and must not
-be altered, and schools are private businesses. So this repository holds city figures only: every row is a count or
-a percentile over at least five schools. To look at one school, use KHDA's own
-[school directory](https://web.khda.gov.ae/en/Education-Directory/schools) or run `tools/fetch.py`, which downloads
-KHDA's file to your computer.
+be altered, and schools are private businesses. So this repository holds city figures only: every fee is a
+percentile over at least five schools. To look at one school, use KHDA's own
+[school directory](https://web.khda.gov.ae/en/Education-Directory/schools).
 
 **A median hides a wide range.** The dearest tenth of schools charge about ten times what the cheapest tenth do. The
 figure for a curriculum says what its typical school charges, not what a good school of that curriculum must cost.
@@ -97,14 +107,17 @@ rated Outstanding or Very good; there are also schools rated Good at a fraction 
 
 ## How fees are allowed to move
 
-Schools in Dubai cannot set tuition freely. KHDA announces an Education Cost Index, and a school may apply to raise
-its fees within it. For 2024/25 a school that kept its inspection rating could go up to the index, one that improved
+**For 2026/27 no private school in Dubai may raise its fees** ([KHDA, 22 May 2026](https://web.khda.gov.ae/en/About-Us/News/2026/Under-Hamdan-bin-Mohammed%E2%80%99s-directives,-Dubai-free)).
+
+Schools in Dubai cannot set tuition freely. In a usual year KHDA announces an Education Cost Index, and a school may
+apply to raise its fees within it. For 2024/25 a school that kept its inspection rating could go up to the index, one that improved
 up to 1.5 to 2 times the index, and one whose rating fell could not raise fees ([KHDA, 2 April 2024](https://web.khda.gov.ae/en/About-Us/News/2024/Education-Cost-Index-set-at-2-6-per-cent-for-2024)).
 The file shows the rule at work: for 2024/25 the index was 2.6%, and the median change at the same schools is
 exactly 2.6%; in the years of a fee freeze nearly every school charged the same as the year before
 ([`fee_changes.csv`](data/fee_changes.csv)). For 2025/26 the index is 2.35%, for
-for-profit schools, and is the ceiling for any increase ([KHDA](https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index)); KHDA's file does not hold that year's
-fees yet, and a scheduled job here picks the new file up when KHDA publishes it.
+for-profit schools, and is the ceiling for any increase ([KHDA, 2 May 2025](https://web.khda.gov.ae/en/About-Us/News/2025/Education-Cost-Index)).
+The rules of the last four years are in [`fee_rule_by_year.csv`](data/fee_rule_by_year.csv). KHDA publishes a year's fees
+when they are final; the newest in its file is 2024/25.
 
 ## What is in it
 
@@ -116,6 +129,7 @@ fees yet, and a scheduled job here picks the new file up when KHDA publishes it.
 | [`data/fees_by_curriculum_and_rating.csv`](data/fees_by_curriculum_and_rating.csv) | A curriculum and a rating, newest year |
 | [`data/fees_by_grade.csv`](data/fees_by_grade.csv) | A school year and a grade, pre-primary to Grade 13 |
 | [`data/fee_changes.csv`](data/fee_changes.csv) | Two school years in a row: how the same schools' fees changed |
+| [`data/fee_rule_by_year.csv`](data/fee_rule_by_year.csv) | A school year from 2023/24: what KHDA allowed, when it said so and where |
 | [`data/school_path_cost.csv`](data/school_path_cost.csv) | A curriculum: fourteen years of school at the newest year's fees |
 | [`data/ratings_by_year.csv`](data/ratings_by_year.csv) | An inspection year and a rating: number and share of schools |
 | [`data/students_by_curriculum.csv`](data/students_by_curriculum.csv) | A school year and a curriculum: schools and pupils |
@@ -132,11 +146,16 @@ fees[fees.school_year == fees.school_year.max()][["curriculum", "schools", "fee_
 
 ## Rebuild it yourself
 
+Save the workbook "Dubai's Private Schools Open Data" from
+[KHDA's data page](https://web.khda.gov.ae/en/Resources/KHDA-data-statistics) as
+`source/DubaiPrivateSchoolsOpenData.xlsx`; it is not kept in this repository. Then:
+
 ```bash
-python3 tools/fetch.py     # downloads KHDA's workbook into source/ (not kept in this repository)
-python3 tools/build.py     # writes data/*.csv
-python3 tools/charts.py    # draws img/ and figures/
-python3 tools/facts.py     # writes FACTS.md and the figures in this README
+python3 tools/fetch.py --local   # compares the workbook in source/ with the one used here
+python3 tools/build.py           # writes data/*.csv
+python3 tools/charts.py          # draws img/ and figures/
+python3 tools/facts.py           # writes FACTS.md and the figures in this README
+python3 tools/page.py            # writes the data of the page in docs/
 python3 -m unittest discover -s tests -v
 ```
 
@@ -151,7 +170,8 @@ layout of the fee sheets changed five times; [`tools/khda.py`](tools/khda.py) ma
 sixteen levels by age (KG1 and FS2 are the same level, Grade 1 and Year 2, and so on). A school's fee for a year is
 the average of its fees from KG1/FS2 to Grade 12/Year 13. The same school is spelled differently from sheet to sheet,
 so schools are linked across years by a cleaned name, and only when the link is unambiguous. Percentiles use linear
-interpolation. A group with fewer than five schools gets no row; the 10th and 90th percentiles need ten.
+interpolation. In the fee tables a group with fewer than five schools gets no row, and the 10th and 90th percentiles need
+ten; the table of ratings counts schools and may show smaller numbers.
 Details, checks and limits: [`METHOD.md`](METHOD.md).
 
 ## Limits
@@ -175,9 +195,15 @@ Education and Indian curricula at the low end, International Baccalaureate at th
 **Do better-rated schools cost more?** On the whole yes, and the gap is large between Good and Very good. See
 [`fees_by_rating.csv`](data/fees_by_rating.csv).
 
-**By how much can a school raise its fees?** By no more than KHDA allows for the year: up to 2.35% for
-2025/26. For 2024/25 it was up to 2.6%, more if the inspection rating had improved and nothing if it had fallen.
-KHDA must approve every change.
+**Can a school raise its fees in 2026/27?** No. KHDA confirmed on 22 May 2026 that private school fees in Dubai do not
+rise for 2026/27.
+
+**By how much could a school raise its fees before?** By no more than KHDA allowed for the year: up to 2.35% for 2025/26.
+For 2024/25 it was up to 2.6%, more if the inspection rating had improved and nothing if it had fallen. KHDA must approve
+every change. The rules by year: [`fee_rule_by_year.csv`](data/fee_rule_by_year.csv).
+
+**Where do families look for a home?** The homes of every area of Dubai are on Taza's map, [taza.ae](https://taza.ae/);
+what each area is like is on its page in [taza.ae/dubai](https://taza.ae/dubai/).
 
 **Is this an official KHDA publication?** No. The figures are computed by Taza from KHDA's open data. KHDA has not
 reviewed or endorsed them.

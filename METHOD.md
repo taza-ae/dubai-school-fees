@@ -3,7 +3,7 @@
 ## Source
 
 One file: KHDA's workbook "Dubai's Private Schools Open Data", linked from
-https://web.khda.gov.ae/en/Resources/KHDA-data-statistics. `tools/fetch.py` downloads it; `data/source.json` records
+https://web.khda.gov.ae/en/Resources/KHDA-data-statistics. It is saved from that page into `source/`; `data/source.json` records
 the address, the date the server gives for the file and its SHA-256 checksum, so anyone can tell whether they are
 looking at the same file.
 
@@ -87,8 +87,8 @@ reset every year.
 
 ## No school can be read out of the tables
 
-Every row describes at least five schools (`MIN_SCHOOLS`), and the 10th and 90th percentiles are given only for
-ten or more. Lowest and highest fees are not published, because each would be one school's fee. The tests enforce
+Every row of the fee tables describes at least five schools (`MIN_SCHOOLS`), and the 10th and 90th percentiles are given only for
+ten or more. `ratings_by_year.csv` holds counts, not fees, and may show fewer. Lowest and highest fees are not published, because each would be one school's fee. The tests enforce
 both, check that the tables hold nothing but numbers, years and the fixed group names, and, where the workbook is
 present, check that no school name from it appears in any file of the repository.
 

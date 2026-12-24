@@ -49,6 +49,19 @@ Newest year only: `school_year`, `curriculum`, `rating`, `schools`, `fee_p25`, `
 | `change_p25_pct`, `change_median_pct`, `change_p75_pct`, `change_mean_pct` | Change of the school's fee, % |
 | `share_unchanged_pct`, `share_raised_pct`, `share_lowered_pct` | Share of those schools, % (unchanged: under 0.05%) |
 
+## fee_rule_by_year.csv
+
+| Column | Meaning |
+|---|---|
+| `school_year` | School year the rule is for |
+| `index_pct` | Education Cost Index KHDA announced, %; empty when none was announced |
+| `same_rating_max_pct` | The most a school that kept its inspection rating could add, % |
+| `improved_rating_max_pct` | The most a school could add after the largest improvement the rule rewards, % |
+| `lower_rating_max_pct` | The most a school whose rating fell could add, %; empty when the announcement does not say |
+| `announced` | Day of KHDA's announcement |
+| `rule` | The rule in words |
+| `source` | KHDA's announcement |
+
 ## school_path_cost.csv
 
 `school_year`, `curriculum` (or All curricula), `schools` (schools with a fee at each of the fourteen levels),

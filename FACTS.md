@@ -14,5 +14,6 @@ Each line is written by `tools/facts.py` from the tables in `data/`. Fees are tu
 10. The median school's fee was AED 15,946 in 2011/12 and AED 32,545 in 2024/25. The set of schools changed over those years (142 schools with fees then, 218 now), so this is not the rise at any one school. `fees_by_year.csv`
 11. Of the schools open today that have been inspected, 75.6% are rated Good or better at their latest inspection; of those among them that were inspected in 2008/09, 38.3% were. Schools that have closed are not in the file. `ratings_by_year.csv`
 12. UK-curriculum schools teach 35.3% of pupils in 2024/25, Indian-curriculum schools 23.6% and American-curriculum schools 13.8%. `students_by_curriculum.csv`
+13. What KHDA allowed: up to 3% for 2023/24 at a school that kept its inspection rating, more for a better one; up to 2.6% for 2024/25 at a school that kept its inspection rating, more for a better one; up to 2.35% for 2025/26; no increase for 2026/27. `fee_rule_by_year.csv`
 
 Credit: Source: Taza (https://taza.ae), dubai-school-fees. Data: KHDA open data.
