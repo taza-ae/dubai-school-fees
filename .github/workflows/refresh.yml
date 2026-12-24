@@ -1,14 +1,18 @@
 # KHDA replaces its workbook about once a year, when a school year's fees are final.
-# This job looks at the file twice a month and rebuilds the tables only when its content has changed.
+# Once a month this job asks for the file under its own name and rebuilds the tables when the content has changed. While
+# KHDA's site refuses scripts, it opens one issue a quarter so that a person looks at the page. The day and the outcome
+# are committed to data/last_check.json, so a reader can see how fresh the look is.
 name: Look for a new KHDA file
 
 on:
   schedule:
-    - cron: "23 5 3,17 * *"
+    - cron: "23 5 3 * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write
+  pages: write
 
 jobs:
   refresh:
@@ -18,28 +22,42 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Download the workbook and compare its checksum
+      - name: Ask for the workbook and compare its checksum
         id: fetch
         run: echo "state=$(python3 tools/fetch.py --check | tail -n 1)" >> "$GITHUB_OUTPUT"
-      - name: Rebuild tables, charts and facts
+      - name: Rebuild tables, charts, facts and the page
         if: steps.fetch.outputs.state == 'changed'
         run: |
           python3 tools/build.py
           python3 tools/charts.py
           python3 tools/facts.py
+          python3 tools/page.py
           python3 -m unittest discover -s tests
-      - name: Commit
-        if: steps.fetch.outputs.state == 'changed'
+      - name: Ask a person to look
+        if: steps.fetch.outputs.state == 'due'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "Taza"
-            git config user.email "info@taza.ae"
-            git add -A
+          title="Look for a new KHDA file by hand"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          [ -n "$num" ] && exit 0
+          gh issue create --title "$title" --body "KHDA's site refuses scripts and nobody has looked for three months. Open https://web.khda.gov.ae/en/Resources/KHDA-data-statistics in a browser, save the workbook into source/ and run python3 tools/fetch.py --local. If it says changed, rebuild as the README describes; in both cases commit data/last_check.json."
+      - name: Commit
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ steps.fetch.outputs.state }}
+        run: |
+          git config user.name "Taza"
+          git config user.email "info@taza.ae"
+          git add -A
+          git diff --cached --quiet && exit 0
+          if [ "$STATE" = changed ]; then
             git commit -m "Rebuild from the KHDA file of $(python3 -c "import json;print(json.load(open('data/source.json')).get('last_modified','a new date'))")"
-            git push
           else
-            echo "The file changed but the tables did not."
+            git commit -m "Record the monthly look for a new KHDA file"
           fi
-      - name: Nothing new
-        if: steps.fetch.outputs.state != 'changed'
-        run: echo "KHDA file ${{ steps.fetch.outputs.state }}."
+          git pull --rebase origin main
+          git push
+          # a push made with the job's own token does not rebuild GitHub Pages
+          if [ "$STATE" = changed ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi
