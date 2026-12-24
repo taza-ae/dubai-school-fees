@@ -69,6 +69,10 @@
       "data_files": "data/fee_changes.csv"
     },
     {
+      "config_name": "fee_rule_by_year",
+      "data_files": "data/fee_rule_by_year.csv"
+    },
+    {
       "config_name": "school_path_cost",
       "data_files": "data/school_path_cost.csv"
     },

@@ -84,6 +84,19 @@
       "share_lowered_pct": "Share of schools that lowered fees, %"
     }
   },
+  "fee_rule_by_year.csv": {
+    "description": "What the regulator KHDA allowed private schools in Dubai to add to tuition, by school year from 2023/24, with its announcement.",
+    "columns": {
+      "school_year": "School year the rule is for",
+      "index_pct": "Education Cost Index announced by KHDA, %; empty when none was announced",
+      "same_rating_max_pct": "The most a school that kept its inspection rating could add, %",
+      "improved_rating_max_pct": "The most a school could add after the largest improvement the rule rewards, %",
+      "lower_rating_max_pct": "The most a school whose rating fell could add, %; empty when the announcement does not say",
+      "announced": "Day of KHDA's announcement",
+      "rule": "The rule in words",
+      "source": "Address of KHDA's announcement"
+    }
+  },
   "school_path_cost.csv": {
     "description": "Fourteen years of school, KG1/FS2 to Grade 12/Year 13, at the newest year's fees, by curriculum.",
     "columns": {
@@ -117,8 +130,7 @@
     }
   },
   "source.json": {
-    "description": "The KHDA workbook the tables were built from: address, server date, size, SHA-256, fee years and row counts.",
-    "columns": {}
+    "description": "The KHDA workbook the tables were built from: address, server date, size, SHA-256, fee years and row counts."
   },
   "LICENSE.md": {
     "description": "Licence terms: what Taza offers, and the conditions of the regulator's open data that continue to apply."

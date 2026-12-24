@@ -6,14 +6,15 @@ abstract: >-
   City-level figures for tuition at private schools in Dubai, computed from the open data of the Knowledge and Human
   Development Authority (KHDA): percentiles of the yearly fee by school year, curriculum, inspection rating and
   grade; the change at the same schools from each year to the next; the cost of fourteen years of school at one
-  year's fees; inspection ratings by year; schools and pupils by curriculum. No school is named. Includes the script
+  year's fees; inspection ratings by year; what the
+  regulator allowed schools to add from 2023/24 to 2026/27; schools and pupils by curriculum. No school is named. Includes the script
   that rebuilds every table from KHDA's file.
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
-date-released: "2026-12-23"
+version: "1.1.0"
+date-released: "2026-12-24"
 url: "https://github.com/taza-ae/dubai-school-fees"
 repository-code: "https://github.com/taza-ae/dubai-school-fees"
 license:

@@ -6,7 +6,7 @@
 #
 # GitHub: [taza-ae/dubai-school-fees](https://github.com/taza-ae/dubai-school-fees)
 #
-# *Tuition only, private schools only. No school is named: every row covers at least five schools.*
+# *Tuition only, private schools only. No school is named: every fee covers at least five schools.*
 
 # %%
 import glob
@@ -14,7 +14,7 @@ import glob
 import matplotlib.pyplot as plt
 import pandas as pd
 
-RAW = "https://raw.githubusercontent.com/taza-ae/dubai-school-fees/v1.0.0/data/"
+RAW = "https://raw.githubusercontent.com/taza-ae/dubai-school-fees/v1.1.0/data/"
 
 
 def find(name):
@@ -52,6 +52,14 @@ ax.set_title("Median change of tuition at the same schools")
 plt.tight_layout()
 plt.show()
 ch[["to_year", "schools_compared", "change_median_pct", "share_unchanged_pct"]]
+
+# %% [markdown]
+# ## What the regulator allowed
+#
+# For 2026/27 no private school in Dubai may raise its fees.
+
+# %%
+pd.read_csv(find("fee_rule_by_year.csv"))[["school_year", "same_rating_max_pct", "announced", "rule"]]
 
 # %% [markdown]
 # ## Rating and price
