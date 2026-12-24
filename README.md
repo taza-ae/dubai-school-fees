@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai school fees: what a year of private school costs by curriculum and inspection rating, and how fees moved. Open data by Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai school fees: what a year of private school costs by curriculum and inspection rating, and how fees moved. Open data by Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai school fees
@@ -73,7 +73,7 @@ The same schools compared from one school year to the next.
 
 <!-- figures:end -->
 
-**[Choose a curriculum on the page](https://taza-ae.github.io/dubai-school-fees/)** · [fees_by_curriculum.csv](data/fees_by_curriculum.csv) · [fee_changes.csv](data/fee_changes.csv) · [Facts](FACTS.md) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Sources and terms](SOURCES.md) · [How to cite](#how-to-cite) · [Homes in Dubai on the map](https://taza.ae/)
+**[Choose a curriculum on the page](https://taza-ae.github.io/dubai-school-fees/)** · [fees_by_curriculum.csv](data/fees_by_curriculum.csv) · [fee_changes.csv](data/fee_changes.csv) · [Facts](FACTS.md) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Sources and terms](SOURCES.md) · [How to cite](#how-to-cite) · [Homes in Dubai on the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/fees-dark.svg">
@@ -202,8 +202,8 @@ rise for 2026/27.
 For 2024/25 it was up to 2.6%, more if the inspection rating had improved and nothing if it had fallen. KHDA must approve
 every change. The rules by year: [`fee_rule_by_year.csv`](data/fee_rule_by_year.csv).
 
-**Where do families look for a home?** The homes of every area of Dubai are on Taza's map, [taza.ae](https://taza.ae/);
-what each area is like is on its page in [taza.ae/dubai](https://taza.ae/dubai/).
+**Where do families look for a home?** The homes of every area of Dubai are on Taza's map, [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme);
+what each area is like is on its page in [taza.ae/dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme).
 
 **Is this an official KHDA publication?** No. The figures are computed by Taza from KHDA's open data. KHDA has not
 reviewed or endorsed them.
@@ -226,7 +226,7 @@ and its [open data page](https://web.khda.gov.ae/en/Resources/KHDA-data-statisti
   comes back and when, with a calculator
 - [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
   by year
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 ## How to cite
 
@@ -264,4 +264,4 @@ KHDA has not reviewed or endorsed these figures. This is information from public
 school.
 
 About Taza: Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the
-city. [taza.ae](https://taza.ae/)
+city. [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme)
