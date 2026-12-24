@@ -37,7 +37,10 @@ main{padding:0 12px 28px}
 .big{font-size:clamp(38px,9vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.08;margin:2px 0 4px;font-variant-numeric:tabular-nums}
 .big small{font-size:.4em;font-weight:600;letter-spacing:0;color:var(--mute)}
 .range{margin:0}
-.hist{display:flex;align-items:flex-end;gap:6px;height:112px;margin-top:4px}.hist span{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:11.5px;color:var(--mute);text-align:center}.hist i{display:block;background:var(--mid);border-radius:4px 4px 2px 2px;margin-bottom:4px}.hist span:last-child i{background:var(--org)}
+.hist em{display:block;font-style:normal;white-space:nowrap;margin:0 -12px}
+.hist span:not(:nth-last-child(3n+1)) em{visibility:hidden}
+@container (min-width:480px){.hist span:not(:nth-last-child(3n+1)) em{visibility:visible}}
+.hist{container-type:inline-size;display:flex;align-items:flex-end;gap:6px;height:112px;margin-top:4px}.hist span{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:11.5px;color:var(--mute);text-align:center}.hist i{display:block;background:var(--mid);border-radius:4px 4px 2px 2px;margin-bottom:4px}.hist span:last-child i{background:var(--org)}
 .two{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
 .k{font-size:13px;color:var(--mute);margin:0}.v{font-size:26px;font-weight:750;letter-spacing:-.02em;margin:0;font-variant-numeric:tabular-nums}.s{font-size:13.5px;color:var(--mute);margin:2px 0 0}
 h2{font-size:22px;margin:34px 0 2px;letter-spacing:-.01em}
@@ -134,7 +137,7 @@ function draw(){
  var top=Math.max.apply(null,ys.map(function(k){return h[k][3]}));
  $('histc').textContent='Median of all '+kind(c)+', year by year';
  $('hist').setAttribute('aria-label','Median fee of '+kind(c)+' by school year, '+yr(ys[0])+' to '+yr(Y));
- $('hist').innerHTML=ys.map(function(k){return '<span title="'+yr(k)+': AED\u00a0'+n(h[k][3])+'"><i style="height:'+(h[k][3]/top*78).toFixed(1)+'%"></i>'+k.slice(2,4)+'/'+k.slice(5)+'</span>'}).join('');
+ $('hist').innerHTML=ys.map(function(k){return '<span title="'+yr(k)+': AED\u00a0'+n(h[k][3])+'"><i style="height:'+(h[k][3]/top*78).toFixed(1)+'%"></i><em>'+k.slice(2,4)+'/'+k.slice(5)+'</em></span>'}).join('');
  var M=110000;function X(v){return (Math.min(v,M)/M*100).toFixed(2)+'%'}
  $('rows').innerHTML=['All'].concat(names).map(function(k){var q=F.curriculum[k][Y];
   return '<button class="row" data-v="'+esc(k)+'" aria-pressed="'+(k===c)+'"><span class="nm">'+esc(k==='All'?'All schools':k)+'<small>'+q[0]+' schools</small></span><span class="tr">'+(q[1]!=null?'<i class="p80" style="left:'+X(q[1])+';width:calc('+X(q[5])+' - '+X(q[1])+')"></i>':'')+'<i class="p50" style="left:'+X(q[2])+';width:calc('+X(q[4])+' - '+X(q[2])+')"></i><i class="md" style="left:'+X(q[3])+'"></i><b style="left:'+X(q[5]!=null?q[5]:q[4])+'">'+n(q[3])+'</b></span></button>'}).join('');
