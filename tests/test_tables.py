@@ -231,7 +231,7 @@ class Statistics(unittest.TestCase):
 
 class Published(unittest.TestCase):
     def test_columns_are_exactly_the_documented_ones(self):
-        files = sorted(f for f in os.listdir(DATA) if f.endswith(".csv"))
+        files = sorted(f for f in os.listdir(DATA) if f.endswith(".csv") and f != "fee_rule_by_year.csv")
         self.assertEqual(files, sorted(ALLOWED_COLUMNS))
         for name, cols in ALLOWED_COLUMNS.items():
             with open(os.path.join(DATA, name), newline="", encoding="utf-8") as f:
@@ -265,6 +265,34 @@ class Published(unittest.TestCase):
                         self.assertTrue(v == "latest" or YEAR.match(v), v)
                     elif v != "":
                         float(v)        # every other cell is a number
+
+    def test_fee_rule(self):
+        """What KHDA allowed: one row a year, each with KHDA's own announcement, and the freeze of 2026/27."""
+        rule = table("fee_rule_by_year.csv")
+        years = [r["school_year"] for r in rule]
+        self.assertEqual(years, ["2023-24", "2024-25", "2025-26", "2026-27"])
+        for r in rule:
+            self.assertTrue(r["source"].startswith("https://web.khda.gov.ae/en/About-Us/News/" + r["announced"][:4]), r)
+            self.assertTrue(r["rule"])
+        self.assertEqual([float(r["same_rating_max_pct"]) for r in rule], [3.0, 2.6, 2.35, 0.0])
+        self.assertEqual(rule[-1]["announced"], "2026-05-22")
+        done = {r["to_year"]: float(r["change_median_pct"]) for r in table("fee_changes.csv")}
+        for r in rule:                       # the median school moved by exactly the index
+            if r["school_year"] in done:
+                self.assertEqual(done[r["school_year"]], float(r["index_pct"]))
+        for name in ("README.md", "FACTS.md", "llms.txt", "SOURCES.md", ".github/editions/dubai-school-fees/card.md"):
+            with open(os.path.join(ROOT, name), encoding="utf-8") as f:
+                self.assertIn("2026/27", f.read(), name)
+
+    def test_page_data_is_current(self):
+        import page
+        with open(page.TARGET, encoding="utf-8") as f:
+            self.assertEqual(f.read(), page.text())
+
+    def test_script_says_who_it_is(self):
+        import fetch
+        self.assertIn("dubai-school-fees", fetch.AGENT)
+        self.assertNotIn("Mozilla", fetch.AGENT)
 
     def test_percentiles_are_in_order(self):
         for name in ("fees_by_year.csv", "fees_by_grade.csv", "fees_by_curriculum.csv", "fees_by_rating.csv"):

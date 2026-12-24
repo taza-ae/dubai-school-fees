@@ -18,4 +18,5 @@ jobs:
         run: |
           python3 tools/charts.py
           python3 tools/facts.py
-          git diff --exit-code img figures FACTS.md README.md
+          python3 tools/page.py
+          git diff --exit-code img figures FACTS.md README.md docs

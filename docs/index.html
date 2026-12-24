@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai school fees: what a year of private school costs by curriculum · Taza</title>
+<meta name="description" content="Dubai private school fees by curriculum, inspection rating and grade: the median school, the usual range, fourteen years of school in one sum, and what the regulator KHDA allows for 2026/27. Free, from open data.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-school-fees/">
+<meta property="og:title" content="What a year of private school costs in Dubai">
+<meta property="og:description" content="By curriculum, inspection rating and grade, from the open data of KHDA. By Taza, taza.ae.">
+<meta property="og:image" content="https://raw.githubusercontent.com/taza-ae/dubai-school-fees/main/.github/social-preview.jpg">
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--ink:#102a3e;--mute:#566c7e;--line:#dfe6ec;--navy:#102a52;--teal:#0a6a7e;--org:#e2552d;--soft:#dcebf3;--mid:#8fc9d9;--on:#fff;--mint:#e3f4ef;--mint-ink:#0f5a49}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1726;--card:#11233a;--ink:#e6f0f6;--mute:#9ab1c2;--line:#22384f;--soft:#1b3553;--mid:#3a7fa0;--teal:#7fd6c2;--navy:#7fd6c2;--org:#f47b4f;--on:#0b1726;--mint:#12382f;--mint-ink:#a9ecd9}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--teal)}
+.wrap{max-width:1080px;margin:0 auto}
+header{background:linear-gradient(180deg,#102a52,#094a68);color:#fff;padding:16px 16px 26px}
+.mark{font-weight:800;font-size:26px;letter-spacing:-.02em;color:#fff;text-decoration:none}.mark b{color:#f47b4f}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:14px 0 8px;letter-spacing:-.01em}
+.lede{color:#cfe8ee;margin:0;max-width:680px}
+main{padding:0 12px 28px}
+.freeze{display:block;background:var(--mint);color:var(--mint-ink);border-radius:14px;padding:12px 16px;margin:14px 0 18px;text-decoration:none}
+.freeze b{font-size:17px}.freeze span{display:block;font-size:14px}
+.lbl{font-size:13px;color:var(--mute);margin:0 0 6px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;margin:0 0 10px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+[hidden]{display:none!important}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;min-height:40px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--on);font-weight:600}
+.chip:disabled{opacity:.42;cursor:default}
+.chip:focus-visible,.row:focus-visible,.bar:focus-visible{outline:2px solid var(--org);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.top{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.who{font-size:14px;color:var(--mute);margin:0}
+.big{font-size:clamp(38px,9vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.08;margin:2px 0 4px;font-variant-numeric:tabular-nums}
+.big small{font-size:.4em;font-weight:600;letter-spacing:0;color:var(--mute)}
+.range{margin:0}
+.hist{display:flex;align-items:flex-end;gap:6px;height:112px;margin-top:4px}.hist span{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:11.5px;color:var(--mute);text-align:center}.hist i{display:block;background:var(--mid);border-radius:4px 4px 2px 2px;margin-bottom:4px}.hist span:last-child i{background:var(--org)}
+.two{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.k{font-size:13px;color:var(--mute);margin:0}.v{font-size:26px;font-weight:750;letter-spacing:-.02em;margin:0;font-variant-numeric:tabular-nums}.s{font-size:13.5px;color:var(--mute);margin:2px 0 0}
+h2{font-size:22px;margin:34px 0 2px;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:14.5px;margin:0 0 12px;max-width:720px}
+.row{display:grid;grid-template-columns:138px minmax(0,1fr);gap:10px;align-items:center;width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:7px 6px;border-radius:10px;cursor:pointer}
+.row[aria-pressed=true]{background:var(--soft)}
+.nm{font-size:14px;line-height:1.25}.nm small{display:block;color:var(--mute);font-size:12.5px}
+.tr{position:relative;height:30px;margin-right:64px}
+.tr i{position:absolute;display:block}
+.p80{top:12px;height:6px;border-radius:3px;background:var(--line)}
+.p50{top:5px;height:20px;border-radius:6px;background:var(--mid)}
+.row[aria-pressed=true] .p80{background:var(--mid);opacity:.55}
+.md{top:1px;width:4px;height:28px;border-radius:2px;background:var(--org);margin-left:-2px}
+.tr b{position:absolute;top:4px;font-size:14px;font-variant-numeric:tabular-nums;padding-left:9px;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);margin:12px 6px 0}.key i{display:inline-block;vertical-align:middle;margin-right:7px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:170px}
+.bar{flex:1;min-width:0;border:0;padding:0;background:none;height:100%;display:flex;align-items:flex-end;cursor:pointer;border-radius:5px}
+.bar i{display:block;width:100%;background:var(--mid);border-radius:5px 5px 2px 2px}.bar[aria-pressed=true] i{background:var(--org)}
+.ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-top:6px}
+.said{margin:0 0 12px;min-height:3em}
+.rules{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.rule .y{font-weight:700;margin:0}.rule .m{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.25}.rule p{margin:0}.rule .t{font-size:14px;color:var(--mute)}
+.rule.now{background:var(--mint);border-color:transparent;color:var(--mint-ink)}.rule.now .t,.rule.now a{color:inherit}
+.plain{font-size:15px;max-width:760px}.plain li{margin:0 0 6px}
+.home{display:block;margin:34px 0 0;background:linear-gradient(120deg,#102a52,#0a6a7e);color:#fff;border-radius:16px;padding:20px;text-decoration:none}
+.home b{font-size:20px}.home span{display:block;color:#cfe8ee;margin-top:2px}
+footer{padding:4px 16px 34px;font-size:14px;color:var(--mute)}
+@media (min-width:760px){.chips{flex-wrap:wrap}.top{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:repeat(4,minmax(0,1fr))}.row{grid-template-columns:230px minmax(0,1fr)}main.wrap{max-width:1112px;padding:0 16px 28px}.card{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="mark" href="https://taza.ae/">taza<b>.ae</b></a>
+<h1>What a year of private school costs in Dubai</h1>
+<p class="lede">Tuition by curriculum, inspection rating and grade, computed from the open data of the regulator, KHDA. Choose a school type and see what the usual school of that kind charges.</p>
+</div></header>
+<main class="wrap">
+<a class="freeze" id="freeze" href="#allowed"></a>
+<p class="lbl" id="l1">Curriculum</p><div class="chips" id="cur" role="group" aria-labelledby="l1"></div>
+<p class="lbl" id="l2">Latest inspection rating</p><div class="chips" id="rat" role="group" aria-labelledby="l2"></div>
+<div class="top">
+<section class="card" aria-live="polite"><p class="who" id="who"></p><p class="big" id="big"></p><p class="range" id="range"></p><p class="s" id="histc" style="margin-top:18px"></p><div class="hist" id="hist" role="img"></div></section>
+<div class="two"><section class="card" id="pathc"><p class="k">KG1 or FS2 to Grade 12 or Year 13</p><p class="v" id="path"></p><p class="s" id="paths"></p></section>
+<section class="card"><p class="k" id="hk"></p><p class="v" id="hv"></p><p class="s" id="hs"></p></section></div>
+</div>
+<h2>Every curriculum on one scale</h2>
+<p class="sub" id="scale"></p>
+<div class="card"><div id="rows"></div>
+<div class="key"><span><i class="md" style="position:static;height:16px;margin-left:0"></i>median school, with its fee</span><span><i class="p50" style="width:26px;height:14px"></i>middle half of schools</span><span><i class="p80" style="width:26px"></i>middle 80%, where ten schools or more</span></div></div>
+<h2>Fees rise with the grade</h2>
+<p class="sub">The median fee at each level, all curricula together. Tap a bar.</p>
+<div class="card"><p class="said" id="said" aria-live="polite"></p><div class="bars" id="bars" role="group" aria-label="Median fee by grade"></div><div class="ends"><span>Pre-primary</span><span>Grade 13</span></div></div>
+<h2 id="allowed">What a school was allowed to add</h2>
+<p class="sub">A school cannot set tuition freely: KHDA announces how much may be added for the year and approves every change.</p>
+<div class="rules" id="rules"></div>
+<h2>Read this with the figures</h2>
+<ul class="plain">
+<li>Tuition only: transport, uniforms, books, meals, trips and deposits come on top; discounts are not counted.</li>
+<li>A school's fee is the average of its fees from KG1 or FS2 to Grade 12 or Year 13. Each school counts once.</li>
+<li>Private schools only. No school is named here; for one school's fees and rating use <a href="https://web.khda.gov.ae/en/Education-Directory/schools">KHDA's directory</a>.</li>
+<li>Rating and price go together, which does not make one the cause of the other.</li>
+</ul>
+<a class="home" href="https://taza.ae/"><b>Looking for a home near the school run?</b><span>The homes of Dubai on one free map: taza.ae</span></a>
+</main>
+<footer class="wrap"><p>Source: <a href="https://taza.ae/">Taza (taza.ae)</a>, <a href="https://github.com/taza-ae/dubai-school-fees">dubai-school-fees</a>: tables, method and sources. Data: KHDA, Dubai's Private Schools Open Data. KHDA has not reviewed or endorsed these figures. <a href="https://taza.ae/dubai/">What each area of Dubai is like</a>.</p></footer>
+<script src="data.js"></script>
+<script>
+(function(){
+var F=window.FEES,Y=F.year,$=function(i){return document.getElementById(i)},st={c:'All',r:''},lv=7;
+var RAT=['Outstanding','Very good','Good','Acceptable'];
+var names=Object.keys(F.curriculum).filter(function(k){return k!=='All'}).sort(function(a,b){return F.curriculum[b][Y][3]-F.curriculum[a][Y][3]});
+function n(v){return Number(v).toLocaleString('en-US')}
+function yr(y){return y.replace('-','/')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function kind(c){return c==='All'?'private schools':c==='Two curricula'?'schools with two curricula':c==='Other national curricula'?'schools of other national curricula':c==='UAE Ministry of Education'?'UAE Ministry of Education schools':c+' curriculum schools'}
+function day(d){return new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}
+function chips(el,items,cur,fn){el.innerHTML=items.map(function(x){return '<button class="chip" data-v="'+esc(x[0])+'" aria-pressed="'+(x[0]===cur)+'"'+(x[2]?' disabled title="Fewer than five such schools"':'')+'>'+esc(x[1])+'</button>'}).join('');
+ el.onclick=function(e){var b=e.target.closest('button');if(b&&!b.disabled)fn(b.dataset.v)}}
+function draw(){
+ var c=st.c,byR=F.rating[c]||{};if(st.r&&!byR[st.r])st.r='';
+ chips($('cur'),[['All','All']].concat(names.map(function(x){return[x,x]})),c,function(v){st.c=v;save()});
+ chips($('rat'),[['','Any rating']].concat(RAT.map(function(x){return[x,x,!byR[x]]})),st.r,function(v){st.r=v;save()});
+ var d=st.r?byR[st.r]:F.curriculum[c][Y];
+ $('who').textContent='Median of '+d[0]+' '+kind(c)+(st.r?' rated '+st.r:'')+', '+yr(Y);
+ $('big').innerHTML='AED\u00a0'+n(d[3])+' <small>a year</small>';
+ $('range').innerHTML='Half of them charge between <b>AED\u00a0'+n(d[2])+'</b> and <b>AED\u00a0'+n(d[4])+'</b>. The median is about AED\u00a0'+n(Math.round(d[3]/120)*10)+' a month over twelve months.';
+ var p=F.path[c];
+ $('pathc').hidden=!p;
+ if(p)$('path').textContent='AED\u00a0'+n(p[2]);
+ if(p)$('paths').textContent='Fourteen years at '+yr(Y)+' fees, median of the '+p[0]+' '+kind(c)+' that teach them all. A yardstick, not a forecast.';
+ var h=F.curriculum[c],ys=Object.keys(h).sort(),a=h[ys[0]][3],z=h[Y][3];
+ $('hk').textContent='Median school in '+yr(ys[0]);$('hv').textContent='AED\u00a0'+n(a);
+ $('hs').textContent=(z>=a?'Up ':'Down ')+Math.abs((z/a-1)*100).toFixed(0)+'% by '+yr(Y)+'. The set of schools changed over these years.';
+ var top=Math.max.apply(null,ys.map(function(k){return h[k][3]}));
+ $('histc').textContent='Median of all '+kind(c)+', year by year';
+ $('hist').setAttribute('aria-label','Median fee of '+kind(c)+' by school year, '+yr(ys[0])+' to '+yr(Y));
+ $('hist').innerHTML=ys.map(function(k){return '<span title="'+yr(k)+': AED\u00a0'+n(h[k][3])+'"><i style="height:'+(h[k][3]/top*78).toFixed(1)+'%"></i>'+k.slice(2,4)+'/'+k.slice(5)+'</span>'}).join('');
+ var M=110000;function X(v){return (Math.min(v,M)/M*100).toFixed(2)+'%'}
+ $('rows').innerHTML=['All'].concat(names).map(function(k){var q=F.curriculum[k][Y];
+  return '<button class="row" data-v="'+esc(k)+'" aria-pressed="'+(k===c)+'"><span class="nm">'+esc(k==='All'?'All schools':k)+'<small>'+q[0]+' schools</small></span><span class="tr">'+(q[1]!=null?'<i class="p80" style="left:'+X(q[1])+';width:calc('+X(q[5])+' - '+X(q[1])+')"></i>':'')+'<i class="p50" style="left:'+X(q[2])+';width:calc('+X(q[4])+' - '+X(q[2])+')"></i><i class="md" style="left:'+X(q[3])+'"></i><b style="left:'+X(q[5]!=null?q[5]:q[4])+'">'+n(q[3])+'</b></span></button>'}).join('');
+ $('rows').onclick=function(e){var b=e.target.closest('button');if(b){st.c=b.dataset.v;save()}};
+ grade();
+ [$('cur'),$('rat')].forEach(function(b){var x=b.querySelector('[aria-pressed=true]');if(x)b.scrollLeft=Math.max(0,x.offsetLeft-b.offsetLeft-60)});
+}
+function grade(){var g=F.grade,m=Math.max.apply(null,g.map(function(x){return x[4]}));
+ $('bars').innerHTML=g.map(function(x,i){return '<button class="bar" data-i="'+i+'" aria-pressed="'+(i===lv)+'" aria-label="'+esc(x[0])+': AED\u00a0'+n(x[4])+'"><i style="height:'+(x[4]/m*100).toFixed(1)+'%"></i></button>'}).join('');
+ $('bars').onclick=function(e){var b=e.target.closest('button');if(b){lv=+b.dataset.i;grade()}};
+ var x=g[lv];$('said').innerHTML='<b>'+esc(x[0])+': AED\u00a0'+n(x[4])+' a year</b> at the median of '+x[1]+' schools; half charge between AED\u00a0'+n(x[3])+' and AED\u00a0'+n(x[5])+'.'}
+function save(){var h=st.c==='All'&&!st.r?'':'#'+encodeURIComponent(st.c)+(st.r?'/'+encodeURIComponent(st.r):'');history.replaceState(null,'',h||location.pathname);draw()}
+(function(){var h=decodeURIComponent(location.hash.slice(1)).split('/');if(F.curriculum[h[0]]){st.c=h[0];if((F.rating[h[0]]||{})[h[1]])st.r=h[1]}})();
+var now=F.rule[F.rule.length-1];
+if(now.most===0)$('freeze').innerHTML='<b>'+yr(now.year)+': fees are frozen</b><span>No private school in Dubai may raise its fees. KHDA, '+day(now.day)+'.</span>';else $('freeze').hidden=true;
+$('scale').textContent='Tuition a year in AED, '+yr(Y)+'. Tap a line to choose it.';
+$('rules').innerHTML=F.rule.slice().reverse().map(function(r){return '<div class="card rule'+(r===now?' now':'')+'"><p class="y">'+yr(r.year)+'</p><p class="m">'+(r.most?'+'+r.most+'%':'0%')+'</p><p class="t">'+esc(r.rule)+'.'+(r.moved!=null?' The median school added '+r.moved+'%.':'')+'</p><p class="t"><a href="'+esc(r.source)+'">KHDA, '+day(r.day)+'</a></p></div>'}).join('');
+draw();
+})();
+</script>
+</body>
+</html>
