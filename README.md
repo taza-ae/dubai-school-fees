@@ -185,6 +185,11 @@ reviewed or endorsed them.
 **Where is the list of schools?** With KHDA: its [directory](https://web.khda.gov.ae/en/Education-Directory/schools)
 and its [open data page](https://web.khda.gov.ae/en/Resources/KHDA-data-statistics).
 
+## Also on
+
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-school-fees) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-school-fees)
+
 ## More open data from Taza
 
 - [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
