@@ -187,12 +187,15 @@ and its [open data page](https://web.khda.gov.ae/en/Resources/KHDA-data-statisti
 
 ## More open data from Taza
 
-- [dubai-rent-and-salary](https://github.com/taza-ae/dubai-rent-and-salary): what a salary rents in Dubai
-- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): every dirham a tenant pays before the keys
-- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): utilities, housing fee, road tolls, parking
-- [uae-holidays-announced](https://github.com/taza-ae/uae-holidays-announced): UAE public holidays as announced, against the dates calculated in advance
-- [dubai-open-data-catalog](https://github.com/taza-ae/dubai-open-data-catalog): what Dubai's open data portals hold
-- The full library: [github.com/taza-ae](https://github.com/taza-ae)
+- [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
+  by bedrooms, set against a monthly pay
+- [UAE public holidays, as announced](https://github.com/taza-ae/uae-holidays-announced): the days off as
+  officially declared since 2017, next to the calendar date, for Python and JavaScript
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
+  comes back and when, with a calculator
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
+  by year
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 ## How to cite
 
