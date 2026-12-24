@@ -32,8 +32,11 @@ the Dubai Data Law.
 - **No school-level rows** are published: no names, addresses, contacts, positions, or one school's fees or rating.
   The fee tables are statistics over groups of at least five schools; the table of ratings is a count.
 - KHDA is named as the source wherever the figures appear.
-- This repository is free and carries no advertising. If you plan a commercial use of figures derived from KHDA's
-  open data, read KHDA's page and ask KHDA.
+- What is here are averages and other statistics for the whole city, free for anyone to read and reuse with credit.
+  Nothing is sold, and no payment or sign-up is asked for them. The publisher, Taza, is a company, and the pages link
+  to its free map of Dubai homes.
+- KHDA has not been asked about this use and has not approved it. If you plan to use figures derived from KHDA's open
+  data for profit, read KHDA's page and ask KHDA first.
 
 ### The same data on Dubai's open data portal
 

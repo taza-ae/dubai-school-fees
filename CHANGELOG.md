@@ -12,6 +12,8 @@
   asks a person to look once a quarter.
 - Corrected: the rule "at least five schools" is about the fee tables. `ratings_by_year.csv` counts schools and shows
   smaller numbers.
+- `SOURCES.md` says plainly how these free city figures relate to KHDA's condition that its open data is "not intended to
+  be used for profit".
 
 The fee figures are the same as in 1.0.0.
 
