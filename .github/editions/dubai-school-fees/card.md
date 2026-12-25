@@ -1,5 +1,5 @@
 <!--hf-->
-<p align="center"><a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai school fees: what a year of private school costs by curriculum and inspection rating. Open data by Taza, taza.ae." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai school fees: what a year of private school costs by curriculum and inspection rating. Open data by Taza, taza.ae." width="100%"></a></p>
 <!--/hf-->
 
 # Dubai school fees
