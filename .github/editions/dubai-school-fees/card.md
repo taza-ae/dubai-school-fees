@@ -6,7 +6,7 @@
 
 What a year of private school costs in Dubai: city-level figures for tuition, computed from the open data of the education regulator
 KHDA: by school year, curriculum, inspection rating and grade, with the change at the same schools from each year
-to the next. No school is named. Made by [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
+to the next. No school is named. Made by [Taza](https://taza.ae/), the best map of Dubai property: open, free, with AI chat.
 
 **For 2026/27 Dubai froze private school fees: no private school may raise them (KHDA, 22 May 2026).** What KHDA allowed in
 each of the last four years is in `data/fee_rule_by_year.csv`.
