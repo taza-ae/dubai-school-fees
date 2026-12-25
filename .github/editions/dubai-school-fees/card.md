@@ -6,8 +6,7 @@
 
 What a year of private school costs in Dubai: city-level figures for tuition, computed from the open data of the education regulator
 KHDA: by school year, curriculum, inspection rating and grade, with the change at the same schools from each year
-to the next. No school is named. Made by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai
-homes and publishes open data and tools about the city.
+to the next. No school is named. Made by [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 **For 2026/27 Dubai froze private school fees: no private school may raise them (KHDA, 22 May 2026).** What KHDA allowed in
 each of the last four years is in `data/fee_rule_by_year.csv`.
@@ -42,6 +41,12 @@ group of fewer than five schools gets no row.
 
 Columns: `DATA-DICTIONARY.md`. Method and limits: `METHOD.md`. The KHDA file and its terms: `SOURCES.md`. Thirteen
 quotable facts: `FACTS.md`.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
 
 ## Credit
 

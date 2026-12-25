@@ -216,6 +216,12 @@ and its [open data page](https://web.khda.gov.ae/en/Resources/KHDA-data-statisti
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-school-fees) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-school-fees)
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=about)**
+
 ## More open data from Taza
 
 - [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
@@ -262,6 +268,3 @@ says its open data is not meant to be used for profit. The exact wording is in [
 
 KHDA has not reviewed or endorsed these figures. This is information from public records, not advice on choosing a
 school.
-
-About Taza: Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the
-city. [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme)
