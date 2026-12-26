@@ -73,7 +73,7 @@ The same schools compared from one school year to the next.
 
 <!-- figures:end -->
 
-**[Choose a curriculum on the page](https://taza-ae.github.io/dubai-school-fees/)** · [fees_by_curriculum.csv](data/fees_by_curriculum.csv) · [fee_changes.csv](data/fee_changes.csv) · [Facts](FACTS.md) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Sources and terms](SOURCES.md) · [How to cite](#how-to-cite) · [Homes in Dubai on the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme)
+**[Browse homes by area](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme-map)** · **[Choose a curriculum on the page](https://taza-ae.github.io/dubai-school-fees/)** · [fees_by_curriculum.csv](data/fees_by_curriculum.csv) · [fee_changes.csv](data/fee_changes.csv) · [Facts](FACTS.md) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Sources and terms](SOURCES.md) · [How to cite](#how-to-cite) · [Homes in Dubai on the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/fees-dark.svg">
