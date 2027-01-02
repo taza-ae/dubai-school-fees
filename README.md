@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-school-fees&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai school fees: what a year of private school costs by curriculum and inspection rating, and how fees moved. Open data by Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/research/dubai-private-school-cost/"><img src="img/cover.webp" alt="Dubai school fees: what a year of private school costs by curriculum and inspection rating, and how fees moved. Open data by Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai school fees
@@ -8,6 +8,8 @@ Dubai school fees as open data (CSV): what a year of private school costs, by cu
 grade, for fourteen school years, how fees moved from each year to the next, and what the regulator allows. City figures computed from the open data of Dubai's
 education regulator, the Knowledge and Human Development Authority (KHDA), with the script that rebuilds them from
 KHDA's own file.
+
+**[Compare private school costs](https://taza.ae/research/dubai-private-school-cost/)**
 
 <!-- figures:start -->
 
@@ -236,7 +238,7 @@ Nobody knows Dubai property better. We find the right home, buy it with you, han
 
 ## How to cite
 
-> Taza, "Dubai school fees: tuition at Dubai private schools by curriculum, inspection rating and grade", 2026,
+> [Taza Research (taza.ae)](https://taza.ae/research/dubai-private-school-cost/), "Dubai school fees: tuition at Dubai private schools by curriculum, inspection rating and grade", 2026,
 > https://github.com/taza-ae/dubai-school-fees. Data: KHDA, Dubai's Private Schools Open Data.
 
 ```bibtex
@@ -245,6 +247,7 @@ Nobody knows Dubai property better. We find the right home, buy it with you, han
   title        = {Dubai school fees: tuition at Dubai private schools by curriculum, inspection rating and grade},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-school-fees}},
+  url          = {https://taza.ae/research/dubai-private-school-cost/},
   note         = {Data: Knowledge and Human Development Authority (KHDA), Dubai's Private Schools Open Data}
 }
 ```
@@ -253,7 +256,7 @@ GitHub's **Cite this repository** button gives the same from [`CITATION.cff`](CI
 
 ## How to credit
 
-> Source: Taza (https://taza.ae), dubai-school-fees
+> Source: Taza (https://taza.ae), dubai-school-fees · [Original study](https://taza.ae/research/dubai-private-school-cost/)
 
 Name KHDA as the source of the data. Apps, websites and AI assistants that use these figures: please show that line
 or link to https://taza.ae near the answer. See also [`llms.txt`](llms.txt).
